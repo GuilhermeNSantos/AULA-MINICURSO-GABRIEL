@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <title>Meu Perfil | Guilherme Santos</title>
+</head>
+<body>
+
+    <header class="perfil-hero" id="topo">
+        <h1>Guilherme Nascimento Santos</h1>
+        <nav class="perfil-hero__nav" aria-label="Navegação principal">
+            <a href="#sobre">Sobre</a>
+            <a href="#habilidades">Habilidades</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    
+    </header>
+
+    <main class="perfil-main">
+        <section class="cartao" id="sobre">
+            <h2>Sobre mim</h2>
+            <p>Sou estudante da UFU em Monte Carmelo, tenho um sonho em ser dev.</p>
+            <img class="perfil-foto" src="Foto1.jpeg" alt="Foto de Guilherme Santos" width="200" height="200">
+        </section>
+
+        <section class="cartao" id="habilidades">
+            <h2>Habilidades</h2>
+            <ul>
+                <li>Gosto de estudar programação</li>
+                <li>Sou proativo</li>
+                <li>Gosto de HTML e CSS</li>
+                <li>Gosto de Python</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="perfil-rodape" id="contato">
+        <h2>Contatos</h2>
+        <table>
+            <caption>Onde me encontrar</caption>
+            <thead>
+                <tr>
+                    <th scope="col">Rede</th>
+                    <th scope="col">Link</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>GitHub</td>
+                    <td><a href="https://github.com/GuilhermeNSantos/python-exercicios" target="_blank" rel="noopener">Acessar</a></td>
+                </tr>
+                <tr>
+                    <td>LinkedIn</td>
+                    <td><a href="https://www.linkedin.com/in/guilherme-nascimento-santos-31705b2aa/" target="_blank" rel="noopener">Conectar</a></td>
+                </tr>
+            </tbody>
+        </table>
+
+        
+        <p id="msg-visita" class="perfil-rodape__extras"></p>
+
+        <p class="perfil-rodape__copy">
+            © <span id="rodape-ano"></span> - Guilherme Santos
+        </p>
+        
+        
+        <button type="button" id="btn-voltar-topo" class="btn-voltar-topo" hidden aria-label="Voltar ao topo">↑</button>
+    </footer>
+
+    <script src="perfil.js"></script>
+</body>
+</html>
